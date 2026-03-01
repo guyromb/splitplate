@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0F172A;
+  --secondary: #38BDF8;
+}
+
+body {
+  font-family: 'Sora', sans-serif;
+  background-color: var(--primary);
+  color: white;
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-blue-500;
+  }
+  
+  .glass {
+    @apply bg-slate-800/50 backdrop-blur-xl border border-slate-700/50;
+  }
+  
+  .glow {
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+  }
+}
